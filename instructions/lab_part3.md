@@ -171,7 +171,7 @@ This was a security assessment, so your deliverable is a short **findings write-
 - [ ] **The `/etc/shadow` root line** — its first line (the `root:` entry) from the traversal (Step 3). You couldn't `cat` this file directly; the traversal is the only way you got it.
 - [ ] **The real earnings figure** — the confidential number from `/opt/wishful-thinking/real_earnings.txt` (Step 4).
 - [ ] **The files the attacker accessed** — every `200 OK` in `server.pcapng` (Step 5), with the ones *outside* the FTP folder marked (the `../` traversal hits — the real damage).
-- [ ] **Your traversal-detection rule** — the `local.rules` line you wrote, plus one `alert_fast` line it produced.
+- [ ] **Your traversal-detection rule** — the `local.rules` line you wrote, plus all four `alert_fast` lines it produced on `server.pcapng`.
 - [ ] **Remediation recommendation** — the two fixes from Step 6.
 
 ### Tips for Success
